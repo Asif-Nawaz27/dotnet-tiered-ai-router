@@ -1,0 +1,175 @@
+Text,Label
+"I was charged twice for my monthly subscription this cycle.",billing
+"Can you explain the extra line item on my last invoice?",billing
+"My credit card was declined but the app still shows an active plan.",billing
+"I need a refund for the annual plan I upgraded to by mistake.",billing
+"Why did my invoice total change from last month without notice?",billing
+"The tax amount on my receipt looks wrong for my region.",billing
+"I'd like to switch from monthly to annual billing to save money.",billing
+"There's a pending charge on my statement I don't recognize.",billing
+"My coupon code didn't apply at checkout and I paid full price.",billing
+"Please update the credit card on file for my subscription.",billing
+"I cancelled last week but was billed again today.",billing
+"Can I get an itemized receipt for expense reporting purposes?",billing
+"The currency shown on my invoice is USD but I pay in EUR.",billing
+"My free trial ended and I was charged before I could cancel.",billing
+"Is there a proration credit when downgrading mid-cycle?",billing
+"I never received an invoice for last month's payment.",billing
+"The autopay failed and now my account shows an overdue balance.",billing
+"How do I add a second payment method for backup billing?",billing
+"My company needs a W-9 form before we can process payment.",billing
+"The price I was quoted during signup doesn't match what I was charged.",billing
+"I want to downgrade my plan to reduce my monthly cost.",billing
+"Can you apply a credit to my account for the outage last week?",billing
+"My PayPal payment didn't go through but the order shows as paid.",billing
+"Why am I being charged a service fee that wasn't in the pricing table?",billing
+"I need last year's invoices for our accounting audit.",billing
+"The seat count on my invoice is higher than the users we actually have.",billing
+"Please cancel my subscription and confirm no further charges will occur.",billing
+"I was charged in a currency I never selected during checkout.",billing
+"Our finance team flagged a duplicate transaction on the corporate card.",billing
+"Can I switch billing contacts without losing my current plan?",billing
+"The discount from my referral code never showed up on the invoice.",billing
+"My subscription renewed at a higher price than what I signed up for.",billing
+"I'd like an invoice addressed to our business instead of my personal name.",billing
+"There's a mismatch between the plan I see in-app and what I'm billed for.",billing
+"Do you offer volume discounts for bulk seat licenses?",billing
+"My bank flagged the transaction as suspicious, can you confirm it's legitimate?",billing
+"I'm being billed for a plan I downgraded from two months ago.",billing
+"Can you send a copy of the payment terms in our contract?",billing
+"The app crashes every time I try to open the reports dashboard.",technical_issue
+"I'm getting a 500 error whenever I upload a CSV file.",technical_issue
+"The mobile app freezes on the login screen after the last update.",technical_issue
+"Data I entered yesterday isn't showing up in the dashboard today.",technical_issue
+"Export to Excel fails halfway through and the file is corrupted.",technical_issue
+"The sync between desktop and mobile stopped working this morning.",technical_issue
+"I keep getting 'Something went wrong' with no other details.",technical_issue
+"The search bar returns zero results even for terms I know exist.",technical_issue
+"Notifications stopped arriving after I updated to the latest version.",technical_issue
+"The page takes over a minute to load during business hours.",technical_issue
+"My integration with the calendar app broke after your last release.",technical_issue
+"Uploading images larger than 5MB just spins forever and never finishes.",technical_issue
+"The chart on the analytics page is showing incorrect totals.",technical_issue
+"I can't save changes to my profile, it just reverts on refresh.",technical_issue
+"The API is returning 429 errors even though we're under our rate limit.",technical_issue
+"Dark mode toggles on but half the screen stays white.",technical_issue
+"The app logged me out mid-task and I lost unsaved work.",technical_issue
+"Attachments in the ticket system show as broken links.",technical_issue
+"The webhook stopped firing after we rotated our API key.",technical_issue
+"Duplicate entries are appearing every time I refresh the list view.",technical_issue
+"The bulk import tool silently drops rows with special characters.",technical_issue
+"Two-factor codes from the authenticator app are rejected as invalid.",technical_issue
+"The dashboard widget shows a spinner that never resolves.",technical_issue
+"Printing from the app cuts off the right edge of every report.",technical_issue
+"The app crashed and now my recent changes are gone.",technical_issue
+"Video uploads fail silently with no error message shown.",technical_issue
+"The date picker won't let me select any day past this month.",technical_issue
+"Our nightly export job has been failing for three days straight.",technical_issue
+"The search index seems out of date compared to what's actually in my account.",technical_issue
+"Copy and paste from the editor strips all formatting unexpectedly.",technical_issue
+"The app shows a blank white screen after the splash logo.",technical_issue
+"Timestamps in the activity log are off by several hours.",technical_issue
+"The Slack integration keeps disconnecting every few hours.",technical_issue
+"Clicking 'Save' does nothing and no error appears in the console.",technical_issue
+"The report generator hangs at 90 percent and never completes.",technical_issue
+"My custom dashboard layout resets every time I log back in.",technical_issue
+"The comparison table renders with overlapping columns on wide screens.",technical_issue
+"I can't log into my account, it says my password is incorrect.",account_access
+"I never received the password reset email I requested.",account_access
+"My account got locked after too many failed login attempts.",account_access
+"Two-factor authentication won't send a code to my phone.",account_access
+"I forgot which email address I used to sign up.",account_access
+"My session keeps expiring every few minutes even while I'm active.",account_access
+"I need to recover access after losing my authenticator device.",account_access
+"Can you merge my two accounts into one login?",account_access
+"Our SSO login redirects to an error page instead of the dashboard.",account_access
+"I changed my email but now I can't log in with either address.",account_access
+"My account was suspended and I don't know why.",account_access
+"The verification link in my signup email has expired.",account_access
+"I'm locked out because I no longer have access to my old phone number.",account_access
+"Can you reset my password manually? The email link isn't arriving.",account_access
+"My admin removed my access and I need it restored.",account_access
+"The 'remember me' option isn't working and I have to log in daily.",account_access
+"I keep getting logged out on mobile but stay logged in on desktop.",account_access
+"How do I transfer account ownership to a new team member?",account_access
+"My account shows as deactivated but I never requested that.",account_access
+"I need to add a recovery email in case I lose access again.",account_access
+"Login with Google stopped working after I changed my Google password.",account_access
+"Our IT team needs to reset access for an employee who left.",account_access
+"I'm being asked for a security question I never set up.",account_access
+"Can you check why my login is flagged as a suspicious device?",account_access
+"I lost access to my account after my phone was stolen.",account_access
+"The magic link login never arrives in my inbox.",account_access
+"My username was changed without my permission, please revert it.",account_access
+"I need to disable two-factor authentication temporarily while traveling.",account_access
+"Access to the shared workspace was revoked after the billing owner left.",account_access
+"Can someone confirm my account isn't compromised? I see unfamiliar activity.",account_access
+"It would be great if you added a dark mode option to the app.",feature_request
+"Can you add support for exporting reports directly to PDF?",feature_request
+"Please consider adding a calendar integration with Outlook.",feature_request
+"I'd love to see keyboard shortcuts for common actions.",feature_request
+"Would it be possible to raise the API rate limit for enterprise plans?",feature_request
+"A bulk edit option for tags would save our team a lot of time.",feature_request
+"Can you add multi-language support for the customer-facing portal?",feature_request
+"It would help if we could schedule recurring reports automatically.",feature_request
+"Please add an undo button for accidental deletions.",feature_request
+"Could you support single sign-on with Okta in the future?",feature_request
+"I'd like the ability to customize the dashboard widgets myself.",feature_request
+"Adding a mobile widget for quick stats would be really useful.",feature_request
+"Can you let us set custom retention periods for archived data?",feature_request
+"It would be nice to have a public API for read-only reporting.",feature_request
+"Please add filters for date ranges in the activity log.",feature_request
+"A dark mode for the mobile app specifically would be appreciated.",feature_request
+"Could you add role-based permissions for team workspaces?",feature_request
+"We'd like an option to white-label the client-facing reports.",feature_request
+"Can you support importing data directly from Google Sheets?",feature_request
+"Please add the ability to duplicate a project template.",feature_request
+"It would be great to get Slack notifications for overdue tasks.",feature_request
+"Could you add offline mode for the mobile app?",feature_request
+"An audit log of admin actions would help with compliance.",feature_request
+"Please consider adding tagging and search for archived tickets.",feature_request
+"Would you add support for two-way calendar sync?",feature_request
+"Can you build a Zapier integration for automating workflows?",feature_request
+"I'd like a way to bulk-export all my historical invoices at once.",feature_request
+"Please add customizable email templates for outbound notifications.",feature_request
+"It would help to have a sandbox environment for testing integrations.",feature_request
+"Could you add annual billing with a discount as an option?",feature_request
+"How do I change the language settings for my account?",general_inquiry
+"What's the difference between the Pro and Enterprise plans?",general_inquiry
+"Do you have documentation on setting up the API?",general_inquiry
+"What are your support hours for live chat?",general_inquiry
+"Is there a mobile app available for iOS and Android?",general_inquiry
+"How long is data retained after I delete a project?",general_inquiry
+"What happens to my data if I cancel my subscription?",general_inquiry
+"Can you point me to the getting started guide?",general_inquiry
+"Do you offer a free trial before committing to a paid plan?",general_inquiry
+"What integrations are available out of the box?",general_inquiry
+"Is there a status page where I can check for outages?",general_inquiry
+"How many users can I add on the Starter plan?",general_inquiry
+"What's included in the onboarding package for new teams?",general_inquiry
+"Do you support GDPR data export requests?",general_inquiry
+"Where can I find the changelog for recent releases?",general_inquiry
+"What's your policy on data residency for EU customers?",general_inquiry
+"How do I contact sales about an enterprise contract?",general_inquiry
+"Can I schedule a demo before signing up?",general_inquiry
+"What browsers are officially supported by the platform?",general_inquiry
+"Is there a community forum for sharing best practices?",general_inquiry
+"What's the typical response time for support tickets?",general_inquiry
+"Do you have a public roadmap I can review?",general_inquiry
+"How does your uptime SLA work for paid plans?",general_inquiry
+"What certifications do you have for security compliance?",general_inquiry
+"Can I get a walkthrough of the reporting features?",general_inquiry
+"What's the recommended way to structure workspaces for a large team?",general_inquiry
+"Do you have a partner program for consultants?",general_inquiry
+"How do I request a custom contract instead of the standard terms?",general_inquiry
+"What training resources are available for new admins?",general_inquiry
+"I was charged but now I can't log in to check my invoice.",billing
+"Not sure if this is a bug or if I'm just missing a setting somewhere.",technical_issue
+"Can you add two-factor authentication? Mine seems to not be working at all.",account_access
+"My payment plan doesn't match what I signed up for, is this expected behavior?",billing
+"The export feature seems broken, or maybe it was never actually supported?",technical_issue
+"I think my account got downgraded automatically but I'm not sure why or how to check.",general_inquiry
+"Something changed after the update and now half my settings are missing.",technical_issue
+"I can't tell if I'm locked out or if the service is just down right now.",account_access
+"Could this be related to my billing plan, or is it a permissions issue on my account?",account_access
+"I'd like this fixed, but if it's intentional, maybe it should be a toggleable setting instead.",feature_request
